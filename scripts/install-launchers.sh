@@ -13,5 +13,8 @@ sudo install -Dm644 "$REPO_ROOT/data/applications/deskcpy-mirror.desktop" \
     "$APPDIR/deskcpy-mirror.desktop"
 sudo install -Dm644 "$REPO_ROOT/data/applications/deskcpy-dex.desktop" \
     "$APPDIR/deskcpy-dex.desktop"
+sudo install -Dm755 "$REPO_ROOT/scripts/dex-launch.sh" \
+    /usr/local/bin/deskcpy-dex-launch
 
-echo "install-launchers: installed deskcpy-mirror.desktop and deskcpy-dex.desktop to $APPDIR"
+echo "install-launchers: installed deskcpy-mirror.desktop, deskcpy-dex.desktop to $APPDIR"
+echo "install-launchers: installed deskcpy-dex-launch to /usr/local/bin"

@@ -11,7 +11,29 @@ launchers:
 - **Phone Desktop Mode** — opens your phone's native Android Desktop Mode
   (Android 16+) in a resizable window, using scrcpy's virtual display
   support. This works on any phone running Android 16 or later — it's a
-  stock Android feature, not tied to any particular manufacturer.
+  stock Android feature, not tied to any particular manufacturer. The
+  launcher also enables `enable_freeform_support` and
+  `force_desktop_mode_on_external_displays` (harmless no-ops on devices/
+  versions that don't recognize them) for a more complete windowing
+  experience.
+
+### Optional: a real taskbar/app switcher
+
+Android's native Desktop Mode has no built-in taskbar or app switcher beyond
+Home/Back. [Taskbar](https://github.com/farmerbb/Taskbar) by farmerbb
+(also on [F-Droid](https://f-droid.org/en/packages/com.farmerbb.taskbar/))
+adds a PC-style taskbar, start menu, and app switching, and is built to work
+with scrcpy's virtual displays. It's not bundled or auto-installed here,
+because in practice it (and Android's desktop-mode-on-a-virtual-display
+support in general) can get visually glitchy after extended use — e.g. the
+clock widget encroaching on and eventually squeezing out the recent-apps
+list, or the collapse arrow no longer visibly hiding the bar. This is an
+upstream rough edge (see
+[Genymobile/scrcpy#6638](https://github.com/Genymobile/scrcpy/issues/6638)),
+not something `deskcpy` can fix. If you hit it, force-stopping and
+reopening Taskbar, or restarting the scrcpy session, is the usual
+workaround. Install it yourself via `adb install` or from F-Droid if you
+want to try it.
 
 Unlike a `.deb`-based install, `deskcpy` builds scrcpy (and SDL3, if your
 distro doesn't package it) from source, so it works across Debian-based
