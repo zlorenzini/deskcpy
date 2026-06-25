@@ -1,0 +1,9 @@
+deskcpy
+Copyright (c) 2026 Zach
+Licensed under the MIT License (see LICENSE).
+
+This project vendors and builds the upstream scrcpy project
+(https://github.com/Genymobile/scrcpy) as a git submodule under
+vendor/scrcpy. scrcpy is Copyright (c) 2018-2025 Genymobile and
+contributors, licensed under the Apache License 2.0
+(https://www.apache.org/licenses/LICENSE-2.0).
